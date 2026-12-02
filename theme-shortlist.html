@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1500px; height:1000px; overflow:hidden; }
+  body {
+    background:#080706;
+    font-family:-apple-system,"Helvetica Neue","PingFang SC",sans-serif;
+    -webkit-font-smoothing:antialiased;
+    padding:26px 30px 22px;
+    display:flex; flex-direction:column;
+  }
+  .head { display:flex; align-items:baseline; gap:14px; padding:0 6px 18px; }
+  .head h1 { font-size:19px; font-weight:600; color:#e8e0d5; letter-spacing:.3px; }
+  .head span { font-size:12px; color:#7d7268; }
+  .head .r { margin-left:auto; font-size:11.5px; color:#6d6259; }
+
+  .grid {
+    flex:1; display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr 1fr;
+    gap:18px 20px; min-height:0;
+  }
+  .p {
+    border-radius:10px; overflow:hidden; border:1px solid rgba(255,255,255,.07);
+    display:flex; flex-direction:column; background:var(--bg);
+    box-shadow:0 10px 26px rgba(0,0,0,.4);
+  }
+  .ph {
+    height:34px; flex:0 0 34px; display:flex; align-items:center; gap:9px;
+    padding:0 14px; border-bottom:1px solid rgba(255,255,255,.055);
+    background:var(--bar);
+  }
+  .ph .n { font-size:12.5px; color:var(--fg); letter-spacing:.2px; }
+  .ph .tag { font-size:10.5px; color:var(--cm); margin-left:auto; letter-spacing:.2px; }
+  .ph .d { display:flex; gap:5px; }
+  .ph .d i { width:7px; height:7px; border-radius:50%; background:var(--cm); opacity:.55; display:block; }
+
+  .pb {
+    flex:1; padding:11px 16px 8px; font-family:"SF Mono",Menlo,monospace;
+    font-size:13px; line-height:20.5px; color:var(--fg); min-height:0;
+  }
+  .pb div { white-space:pre; }
+  .cm { color:var(--cm); font-style:italic; }
+  .kw { color:var(--at); }
+  .sel { color:var(--sel); }
+  .pr { color:var(--pr); }
+  .nm { color:var(--num); }
+  .fn { color:var(--fn); }
+  .pn { color:var(--pn); }
+  .st { color:var(--str); }
+
+  .foot { padding:14px 8px 0; font-size:11px; color:#6a5f56; display:flex; gap:18px; }
+  .foot b { color:#8d8175; font-weight:500; }
+</style>
+</head>
+<body>
+
+<div class="head">
+  <h1>6 套护眼深色主题 · 同码对比</h1>
+  <span>同一段 CSS，同一字号</span>
+  <div class="r">色值按各主题公开色板近似还原，实际效果以插件为准</div>
+</div>
+
+<div class="grid">
+
+  <!-- Catppuccin Mocha -->
+  <div class="p" style="--bg:#1e1e2e;--bar:#181825;--fg:#cdd6f4;--cm:#6c7086;--at:#cba6f7;--sel:#f5c2e7;--pr:#89b4fa;--num:#fab387;--fn:#89dceb;--pn:#9399b2;--str:#a6e3a1">
+    <div class="ph"><div class="d"><i></i><i></i><i></i></div><span class="n">Catppuccin Mocha</span><span class="tag">柔雾 · 全色相低饱和</span></div>
+    <div class="pb">
+<div><span class="cm">/* 6 个主题，同一段代码 */</span></div>
+<div><span class="pn">.</span><span class="sel">profile-card</span><span class="pn"> {</span></div>
+<div>  <span class="pr">background</span><span class="pn">:</span> <span class="fn">var</span><span class="pn">(</span><span class="pr">--surface</span><span class="pn">);</span></div>
+<div>  <span class="pr">border</span><span class="pn">:</span> <span class="nm">1px</span> <span class="pn">solid</span> <span class="fn">rgba</span><span class="pn">(</span><span class="nm">224, 160, 106, .18</span><span class="pn">);</span></div>
+<div>  <span class="pr">transition</span><span class="pn">:</span> <span class="pn">transform</span> <span class="nm">180ms</span> <span class="pn">ease</span><span class="pn">;</span></div>
+<div><span class="pn">}</span></div>
+<div> </div>
+<div><span class="kw">@media</span> <span class="pn">(</span>prefers-reduced-motion<span class="pn">:</span> reduce<span class="pn">) {</span></div>
+<div>  <span class="pn">.</span><span class="sel">profile-card</span><span class="pn"> {</span> <span class="pr">transform</span><span class="pn">:</span> none<span class="pn">; }</span></div>
+<div><span class="pn">}</span></div>
+    </div>
+  </div>
+
+  <!-- Tokyo Night Storm -->
+  <div class="p" style="--bg:#24283b;--bar:#1f2335;--fg:#a9b1d6;--cm:#565f89;--at:#bb9af7;--sel:#9ece6a;--pr:#7aa2f7;--num:#f7768e;--fn:#7aa2f7;--pn:#9aa5ce;--str:#9ece6a">
+    <div class="ph"><div class="d"><i></i><i></i><i></i></div><span class="n">Tokyo Night Storm</span><span class="tag">深蓝底 · 霓虹克制</span></div>
+    <div class="pb">
+<div><span class="cm">/* 6 个主题，同一段代码 */</span></div>
+<div><span class="pn">.</span><span class="sel">profile-card</span><span class="pn"> {</span></div>
+<div>  <span class="pr">background</span><span class="pn">:</span> <span class="fn">var</span><span class="pn">(</span><span class="pr">--surface</span><span class="pn">);</span></div>
+<div>  <span class="pr">border</span><span class="pn">:</span> <span class="nm">1px</span> <span class="pn">solid</span> <span class="fn">rgba</span><span class="pn">(</span><span class="nm">224, 160, 106, .18</span><span class="pn">);</span></div>
+<div>  <span class="pr">transition</span><span class="pn">:</span> <span class="pn">transform</span> <span class="nm">180ms</span> <span class="pn">ease</span><span class="pn">;</span></div>
+<div><span class="pn">}</span></div>
+<div> </div>
+<div><span class="kw">@media</span> <span class="pn">(</span>prefers-reduced-motion<span class="pn">:</span> reduce<span class="pn">) {</span></div>
+<div>  <span class="pn">.</span><span class="sel">profile-card</span><span class="pn"> {</span> <span class="pr">transform</span><span class="pn">:</span> none<span class="pn">; }</span></div>
+<div><span class="pn">}</span></div>
+    </div>
+  </div>
+
+  <!-- Rosé Pine Moon -->
+  <div class="p" style="--bg:#232136;--bar:#1f1d2e;--fg:#e0def4;--cm:#6e6a86;--at:#eb6f92;--sel:#c4a7e7;--pr:#9ccfd8;--num:#f6c177;--fn:#ea9a97;--pn:#908caa;--str:#f6c177">
+    <div class="ph"><div class="d"><i></i><i></i><i></i></div><span class="n">Rosé Pine Moon</span><span class="tag">暖紫 · 设计感强</span></div>
+    <div class="pb">
+<div><span class="cm">/* 6 个主题，同一段代码 */</span></div>
+<div><span class="pn">.</span><span class="sel">profile-card</span><span class="pn"> {</span></div>
+<div>  <span class="pr">background</span><span class="pn">:</span> <span class="fn">var</span><span class="pn">(</span><span class="pr">--surface</span><span class="pn">);</span></div>
+<div>  <span class="pr">border</span><span class="pn">:</span> <span class="nm">1px</span> <span class="pn">solid</span> <span class="fn">rgba</span><span class="pn">(</span><span class="nm">224, 160, 106, .18</span><span class="pn">);</span></div>
+<div>  <span class="pr">transition</span><span class="pn">:</span> <span class="pn">transform</span> <span class="nm">180ms</span> <span class="pn">ease</span><span class="pn">;</span></div>
+<div><span class="pn">}</span></div>
+<div> </div>
+<div><span class="kw">@media</span> <span class="pn">(</span>prefers-reduced-motion<span class="pn">:</span> reduce<span class="pn">) {</span></div>
+<div>  <span class="pn">.</span><span class="sel">profile-card</span><span class="pn"> {</span> <span class="pr">transform</span><span class="pn">:</span> none<span class="pn">; }</span></div>
+<div><span class="pn">}</span></div>
+    </div>
+  </div>
+
+  <!-- Everforest Dark -->
+  <div class="p" style="--bg:#2d353b;--bar:#272e33;--fg:#d3c6aa;--cm:#859289;--at:#e67e80;--sel:#a7c080;--pr:#7fbbb3;--num:#dbbc7f;--fn:#83c092;--pn:#9da9a0;--str:#a7c080">
+    <div class="ph"><div class="d"><i></i><i></i><i></i></div><span class="n">Everforest Dark</span><span class="tag">苔绿 · 低对比最省眼</span></div>
+    <div class="pb">
+<div><span class="cm">/* 6 个主题，同一段代码 */</span></div>
+<div><span class="pn">.</span><span class="sel">profile-card</span><span class="pn"> {</span></div>
+<div>  <span class="pr">background</span><span class="pn">:</span> <span class="fn">var</span><span class="pn">(</span><span class="pr">--surface</span><span class="pn">);</span></div>
+<div>  <span class="pr">border</span><span class="pn">:</span> <span class="nm">1px</span> <span class="pn">solid</span> <span class="fn">rgba</span><span class="pn">(</span><span class="nm">224, 160, 106, .18</span><span class="pn">);</span></div>
+<div>  <span class="pr">transition</span><span class="pn">:</span> <span class="pn">transform</span> <span class="nm">180ms</span> <span class="pn">ease</span><span class="pn">;</span></div>
+<div><span class="pn">}</span></div>
+<div> </div>
+<div><span class="kw">@media</span> <span class="pn">(</span>prefers-reduced-motion<span class="pn">:</span> reduce<span class="pn">) {</span></div>
+<div>  <span class="pn">.</span><span class="sel">profile-card</span><span class="pn"> {</span> <span class="pr">transform</span><span class="pn">:</span> none<span class="pn">; }</span></div>
+<div><span class="pn">}</span></div>
+    </div>
+  </div>
+
+  <!-- Kanagawa Wave -->
+  <div class="p" style="--bg:#1f1f28;--bar:#1a1a22;--fg:#dcd7ba;--cm:#727169;--at:#957fb8;--sel:#7e9cd8;--pr:#7fb4ca;--num:#d27e99;--fn:#7e9cd8;--pn:#9cabca;--str:#98bb6c">
+    <div class="ph"><div class="d"><i></i><i></i><i></i></div><span class="n">Kanagawa Wave</span><span class="tag">墨色 · 和风留白</span></div>
+    <div class="pb">
+<div><span class="cm">/* 6 个主题，同一段代码 */</span></div>
+<div><span class="pn">.</span><span class="sel">profile-card</span><span class="pn"> {</span></div>
+<div>  <span class="pr">background</span><span class="pn">:</span> <span class="fn">var</span><span class="pn">(</span><span class="pr">--surface</span><span class="pn">);</span></div>
+<div>  <span class="pr">border</span><span class="pn">:</span> <span class="nm">1px</span> <span class="pn">solid</span> <span class="fn">rgba</span><span class="pn">(</span><span class="nm">224, 160, 106, .18</span><span class="pn">);</span></div>
+<div>  <span class="pr">transition</span><span class="pn">:</span> <span class="pn">transform</span> <span class="nm">180ms</span> <span class="pn">ease</span><span class="pn">;</span></div>
+<div><span class="pn">}</span></div>
+<div> </div>
+<div><span class="kw">@media</span> <span class="pn">(</span>prefers-reduced-motion<span class="pn">:</span> reduce<span class="pn">) {</span></div>
+<div>  <span class="pn">.</span><span class="sel">profile-card</span><span class="pn"> {</span> <span class="pr">transform</span><span class="pn">:</span> none<span class="pn">; }</span></div>
+<div><span class="pn">}</span></div>
+    </div>
+  </div>
+
+  <!-- Vesper -->
+  <div class="p" style="--bg:#101010;--bar:#0c0c0c;--fg:#ffffff;--cm:#7e7e7e;--at:#ffc799;--sel:#ffc799;--pr:#ffffff;--num:#ffc799;--fn:#ffffff;--pn:#a0a0a0;--str:#99ffe4">
+    <div class="ph"><div class="d"><i></i><i></i><i></i></div><span class="n">Vesper</span><span class="tag">近纯黑 · 极简单色</span></div>
+    <div class="pb">
+<div><span class="cm">/* 6 个主题，同一段代码 */</span></div>
+<div><span class="pn">.</span><span class="sel">profile-card</span><span class="pn"> {</span></div>
+<div>  <span class="pr">background</span><span class="pn">:</span> <span class="fn">var</span><span class="pn">(</span><span class="pr">--surface</span><span class="pn">);</span></div>
+<div>  <span class="pr">border</span><span class="pn">:</span> <span class="nm">1px</span> <span class="pn">solid</span> <span class="fn">rgba</span><span class="pn">(</span><span class="nm">224, 160, 106, .18</span><span class="pn">);</span></div>
+<div>  <span class="pr">transition</span><span class="pn">:</span> <span class="pn">transform</span> <span class="nm">180ms</span> <span class="pn">ease</span><span class="pn">;</span></div>
+<div><span class="pn">}</span></div>
+<div> </div>
+<div><span class="kw">@media</span> <span class="pn">(</span>prefers-reduced-motion<span class="pn">:</span> reduce<span class="pn">) {</span></div>
+<div>  <span class="pn">.</span><span class="sel">profile-card</span><span class="pn"> {</span> <span class="pr">transform</span><span class="pn">:</span> none<span class="pn">; }</span></div>
+<div><span class="pn">}</span></div>
+    </div>
+  </div>
+
+</div>
+
+<div class="foot">
+  <span><b>选法</b>：先看底色温度（冷蓝 / 中性 / 暖褐 / 苔绿），再看关键字是否抢眼。</span>
+  <span><b>注意</b>：Vesper 与 Kanagawa 的对比度偏高，夜里要配低亮度屏幕。</span>
+</div>
+
+</body>
+</html>

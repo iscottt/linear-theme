@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1440px; height:900px; overflow:hidden; }
+  body {
+    background:
+      radial-gradient(880px 520px at 18% 4%, #1f2129 0%, rgba(31,33,41,0) 60%),
+      radial-gradient(760px 460px at 86% 98%, #1b1d25 0%, rgba(27,29,37,0) 58%),
+      #0d0e10;
+    font-family: "SF Mono", Menlo, "JetBrains Mono", monospace;
+    -webkit-font-smoothing:antialiased;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .card {
+    width:1120px; height:774px;
+    background:#191a1c;
+    border:1px solid #2a2b30;
+    border-radius:14px;
+    box-shadow: 0 44px 110px rgba(0,0,0,.6), 0 1px 0 rgba(255,255,255,.03) inset;
+    display:flex; flex-direction:column; overflow:hidden;
+    position:relative;
+  }
+  .card::before {
+    content:""; position:absolute; top:0; left:0; right:0; height:2px;
+    background:linear-gradient(90deg,#5e6ad2 0%,#76cff6 34%,#83dcdc 60%,#f69de0 84%,#fcdf9f 100%);
+    opacity:.9;
+  }
+  .topbar {
+    height:56px; flex:0 0 56px;
+    background:#151618;
+    border-bottom:1px solid #26272b;
+    display:flex; align-items:center; padding:0 22px; gap:16px;
+  }
+  .dots { display:flex; gap:9px; }
+  .dot { width:12px; height:12px; border-radius:50%; }
+  .tab {
+    background:#1f2023; color:#e4e5e8;
+    font-size:14px; padding:7px 15px; border-radius:7px;
+    display:flex; align-items:center; gap:8px;
+    border:1px solid #2a2b30;
+  }
+  .tab .ts { color:#76cff6; font-size:11px; letter-spacing:.4px; }
+  .spacer { flex:1; }
+  .badge {
+    font-size:12px; color:#b8bcc8; background:#1f2023;
+    border:1px solid #2a2b30; border-radius:20px; padding:5px 13px;
+    display:flex; align-items:center; gap:7px;
+  }
+  .badge i { width:7px; height:7px; border-radius:50%; background:#5e6ad2; box-shadow:0 0 8px #5e6ad2; display:block; }
+
+  .code { flex:1; display:flex; padding:14px 0 6px 0; }
+  .gutter {
+    width:82px; flex:0 0 82px; text-align:right; padding-right:30px;
+    color:#5c5c60; font-size:15px; line-height:31px; user-select:none;
+  }
+  .lines { flex:1; font-size:19px; line-height:31px; padding-right:24px; }
+  .lines div { white-space:pre; color:#e4e5e8; }
+  .active { background:#1e1f23; box-shadow: inset 2px 0 0 #5e6ad2; }
+
+  .statusbar {
+    height:40px; flex:0 0 40px; background:#151618;
+    border-top:1px solid #26272b;
+    display:flex; align-items:center; padding:0 22px; gap:20px;
+    font-size:12px; color:#8f9199;
+  }
+  .statusbar .accent { color:#8fa6ff; }
+  .swatches { display:flex; gap:6px; margin-left:auto; align-items:center; }
+  .sw { width:12px; height:12px; border-radius:3px; }
+</style>
+</head>
+<body>
+<div class="card">
+
+  <div class="topbar">
+    <div class="dots">
+      <span class="dot" style="background:#ff5f57"></span>
+      <span class="dot" style="background:#febc2e"></span>
+      <span class="dot" style="background:#28c840"></span>
+    </div>
+    <div class="tab">user.service.ts <span class="ts">TS</span></div>
+    <div class="spacer"></div>
+    <div class="badge"><i></i>Linear Colorblind</div>
+  </div>
+
+  <div class="code">
+    <div class="gutter">
+      1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9<br>10<br>11<br>12<br>13<br>14<br>15<br>16<br>17<br>18<br>19<br>20<br>21
+    </div>
+    <div class="lines">
+<div><span style="color:#f69de0">import</span> <span style="color:#f7bf8b">{</span> <span style="color:#8fa6ff">createServer</span> <span style="color:#f7bf8b">}</span> <span style="color:#f69de0">from</span> <span style="color:#fcdf9f">"node:http"</span><span style="color:#f7bf8b">;</span></div>
+<div> </div>
+<div><span style="color:#f69de0">interface</span> <span style="color:#76cff6">User</span> <span style="color:#f7bf8b">{</span></div>
+<div>  <span style="color:#f7bf8b">id</span><span style="color:#f7bf8b">:</span> <span style="color:#76cff6">string</span><span style="color:#f7bf8b">;</span></div>
+<div>  <span style="color:#f7bf8b">name</span><span style="color:#f7bf8b">:</span> <span style="color:#76cff6">string</span><span style="color:#f7bf8b">;</span></div>
+<div>  <span style="color:#f7bf8b">email</span><span style="color:#f7bf8b">:</span> <span style="color:#76cff6">string</span><span style="color:#f7bf8b">;</span></div>
+<div>  <span style="color:#f7bf8b">role</span><span style="color:#f7bf8b">:</span> <span style="color:#fcdf9f">"admin"</span> <span style="color:#f7bf8b">|</span> <span style="color:#fcdf9f">"member"</span><span style="color:#f7bf8b">;</span></div>
+<div><span style="color:#f7bf8b">}</span></div>
+<div> </div>
+<div><span style="color:#6b6d78;font-style:italic">// 低饱和底色配高对比前景，久看不刺眼</span></div>
+<div><span style="color:#f69de0">const</span> <span style="color:#8fa6ff">config</span> <span style="color:#e4e5e8">=</span> <span style="color:#f7bf8b">{</span></div>
+<div>  <span style="color:#f7bf8b">apiUrl</span><span style="color:#f7bf8b">:</span> <span style="color:#fcdf9f">"https://api.example.com"</span><span style="color:#f7bf8b">,</span></div>
+<div>  <span style="color:#f7bf8b">timeout</span><span style="color:#f7bf8b">:</span> <span style="color:#83dcdc">5000</span><span style="color:#f7bf8b">,</span></div>
+<div>  <span style="color:#f7bf8b">retry</span><span style="color:#f7bf8b">:</span> <span style="color:#8fa6ff">true</span><span style="color:#f7bf8b">,</span></div>
+<div><span style="color:#f7bf8b">}</span><span style="color:#f7bf8b">;</span></div>
+<div> </div>
+<div><span style="color:#f69de0">async function</span> <span style="color:#83dcdc">fetchUser</span><span style="color:#f7bf8b">(</span><span style="color:#f7bf8b">id</span><span style="color:#f7bf8b">:</span> <span style="color:#76cff6">string</span><span style="color:#f7bf8b">)</span><span style="color:#f7bf8b">:</span> <span style="color:#76cff6">Promise</span><span style="color:#f7bf8b">&lt;</span><span style="color:#76cff6">User</span> <span style="color:#f7bf8b">|</span> <span style="color:#8fa6ff">null</span><span style="color:#f7bf8b">&gt;</span> <span style="color:#f7bf8b">{</span></div>
+<div class="active">  <span style="color:#f69de0">const</span> <span style="color:#8fa6ff">res</span> <span style="color:#e4e5e8">=</span> <span style="color:#f69de0">await</span> <span style="color:#83dcdc">fetch</span><span style="color:#f7bf8b">(</span><span style="color:#f7bf8b">`${</span><span style="color:#8fa6ff">config</span><span style="color:#f7bf8b">.</span><span style="color:#f7bf8b">apiUrl</span><span style="color:#f7bf8b">}</span><span style="color:#fcdf9f">/v2/users/</span><span style="color:#f7bf8b">${</span><span style="color:#8fa6ff">id</span><span style="color:#f7bf8b">}</span><span style="color:#f7bf8b">`</span><span style="color:#f7bf8b">)</span><span style="color:#f7bf8b">;</span></div>
+<div>  <span style="color:#ca9dfd">if</span> <span style="color:#f7bf8b">(</span><span style="color:#e4e5e8">!</span><span style="color:#8fa6ff">res</span><span style="color:#f7bf8b">.</span><span style="color:#f7bf8b">ok</span><span style="color:#f7bf8b">)</span> <span style="color:#ca9dfd">return</span> <span style="color:#8fa6ff">null</span><span style="color:#f7bf8b">;</span></div>
+<div>  <span style="color:#ca9dfd">return</span> <span style="color:#8fa6ff">res</span><span style="color:#f7bf8b">.</span><span style="color:#83dcdc">json</span><span style="color:#f7bf8b">()</span> <span style="color:#f69de0">as</span> <span style="color:#76cff6">Promise</span><span style="color:#f7bf8b">&lt;</span><span style="color:#76cff6">User</span><span style="color:#f7bf8b">&gt;</span><span style="color:#f7bf8b">;</span></div>
+<div><span style="color:#f7bf8b">}</span></div>
+    </div>
+  </div>
+
+  <div class="statusbar">
+    <span class="accent">main*</span>
+    <span>TypeScript</span>
+    <span>UTF-8</span>
+    <span>Ln 18, Col 3</span>
+    <div class="swatches">
+      <span class="sw" style="background:#f69de0"></span>
+      <span class="sw" style="background:#ca9dfd"></span>
+      <span class="sw" style="background:#8fa6ff"></span>
+      <span class="sw" style="background:#f7bf8b"></span>
+      <span class="sw" style="background:#83dcdc"></span>
+      <span class="sw" style="background:#76cff6"></span>
+      <span class="sw" style="background:#fcdf9f"></span>
+      <span class="sw" style="background:#5e6ad2"></span>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
